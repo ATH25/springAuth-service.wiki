@@ -11,6 +11,19 @@ Authorization: Basic aHRtbDU6cGFzc3dvcmQ=
 Username: html5   
 Password: password   
 
+**Go to body tab and select _form data_**       
+Enter the following key value pairs      
+username: username     
+password: password1    
+grant_type: password    
+scope: openid     
+client_id: html5     
+client_secret: password     
+
+
+
+
+
 
 
 
