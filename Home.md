@@ -4,16 +4,16 @@ _http://localhost:9191/app/oauth/token_ in postman (you can use other tools as w
 Change the request type to POST.    
 
 **In the header tab add the following key value pairs**   
-Content-Type: application/json    
+Content-Type: application/x-www-form-urlencoded    
 Authorization: Basic aHRtbDU6cGFzc3dvcmQ=    
 
 **In the Authorization tab change the type to _Basic Auth_ and add the following values for Username and Password:**    
 Username: html5   
 Password: password   
 
-**Go to body tab and select _form data_**       
+**Go to body tab and select _x-www-form-urlencoded_**       
 Enter the following key value pairs      
-username: username     
+username: name1     
 password: password1    
 grant_type: password    
 scope: openid     
