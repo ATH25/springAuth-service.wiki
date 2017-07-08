@@ -9,7 +9,7 @@ Authorization: Basic aHRtbDU6cGFzc3dvcmQ=
 
 **In the Authorization tab change the type to _Basic Auth_ and add the following values for Username and Password:**    
 Username: html5   
-Password: password   
+Password: secret   
 
 **Go to body tab and select _x-www-form-urlencoded_**       
 Enter the following key value pairs      
