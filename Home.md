@@ -17,8 +17,8 @@ username: name1
 password: password1    
 grant_type: password    
 scope: openid     
-client_id: html5     <optional>
-client_secret: password     <optional>
+client_id: html5         <optional>
+client_secret: password         <optional>
 
 
 
